@@ -10,3 +10,4 @@ set(CMAKE_CXX_STANDARD_REQUIRED True)
 set(CMAKE_GENERATOR "Ninja")
 
 add_executable(aoc1 aoc1.cpp)
+add_executable(aoc2 aoc2.cpp)
