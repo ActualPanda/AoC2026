@@ -40,8 +40,7 @@ auto main(int argc, char **argv) -> int {
                         [&product](auto it) { product *= it.first; });
   std::cout << "Part 1: " << product << std::endl;
 
-  std::sort(sorted_data.begin(), sorted_data.end(),
-            [](auto a, auto b) { return a.second < b.second; });
+  std::ranges::reverse(sorted_data);
 
   product = 1;
   std::ranges::for_each(sorted_data | std::views::take(3),
