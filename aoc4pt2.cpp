@@ -3,9 +3,7 @@
 #include <sstream>
 #include <string>
 
-const std::string replacements = "roygbv";
-
-auto substitute(const std::string &input, std::string &pattern) -> int {
+auto substitute(const std::string &input, const std::string &pattern) -> int {
   bool found = true;
   for (int i = 0; i < input.length(); i += pattern.length()) {
     for (int j = 0; j < pattern.length() && i + j < input.length(); ++j) {

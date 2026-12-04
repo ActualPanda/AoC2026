@@ -3,8 +3,6 @@
 #include <string>
 #include <vector>
 
-const std::string replacements = "roygbv";
-
 auto substitute(const std::string &input, const std::string &pattern) -> int {
   bool found = true;
   for (int i = 0; i < input.length(); i += pattern.length()) {
